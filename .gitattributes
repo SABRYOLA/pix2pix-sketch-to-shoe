@@ -1,0 +1,10 @@
+# Normalize text files to LF in the repository
+* text=auto eol=lf
+
+# Treat these as binary (no line-ending conversion, no text diffs)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pt binary
+*.pth binary
+*.ipynb -text
